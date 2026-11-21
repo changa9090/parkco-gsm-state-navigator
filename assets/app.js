@@ -900,7 +900,7 @@
     document.getElementById("lbl-wrap-py")?.classList?.remove("is-disabled");
 
     const eduAllowsStem = eduVal === "20" || eduVal === "15";
-    const stemAllowed = auStudyChecked && eduAllowsStem;
+    const stemAllowed = eduAllowsStem; // reg 2.26AC(5A): no Australian study prerequisite for 6D7A1
     if (stemEl) {
       if (!stemAllowed) stemEl.checked = false;
       stemEl.disabled = !stemAllowed;
@@ -1149,8 +1149,8 @@
       <div class="alert-box ${ageBlocked ? "alert-box--danger" : "alert-box--success"}" style="margin-top:0.8rem;">
         ${ageBlocked
           ? (en
-            ? "<strong>❌ Ineligible for GSM 189 / 190 / 491 (Under-45 Statutory Age Cap Exceeded)</strong>: Even if other factors total 65+ points, Subclasses 189, 190, and 491 strictly require being under 45 at the time of invitation (<code>cl 189.221 / 190.211 / 491.212</code>). Please review alternative pathways such as the <a href='https://changa9090.github.io/parkco-dama-navigator/'><strong>13-Region DAMA Navigator (Age 50/55 PR Concessions)</strong></a> or <a href='https://changa9090.github.io/parkco-sid-ens-navigator/'><strong>SID 482 → ENS 186 Age Exemptions (High Income / Medical / Academic)</strong></a>."
-            : "<strong>❌ 신청 불가 (만 45세 미만 법정 상한 초과 · DAMA/186 특례 등 대체 경로 검토)</strong>: 다른 항목 합계가 65점 이상이더라도 일반기술이민(189·190·491)은 초청 시점 만 45세 미만 요건(<code>cl 189.221 / 190.211 / 491.212</code>)을 충족하지 못하면 신청이 원천 불가합니다. 만 45~54세 구간은 <a href='https://changa9090.github.io/parkco-dama-navigator/'><strong>DAMA 13개 지역 네비게이터(만 50·55세 연령 상한 특례)</strong></a> 또는 <a href='https://changa9090.github.io/parkco-sid-ens-navigator/'><strong>SID 482 → ENS 186 고소득·의사·대학 교원 연령 면제 특례</strong></a>를 검토하시기 바랍니다.")
+            ? "<strong>❌ Ineligible for GSM 189 / 190 / 491 (Under-45 Statutory Age Cap Exceeded)</strong>: Even if other factors total 65+ points, Subclasses 189, 190, and 491 strictly require being under 45 at the time of invitation (<code>Sch 1 items 1137(4B), 1138(4), 1241(4), table item 3</code>). Please review alternative pathways such as the <a href='https://changa9090.github.io/parkco-dama-navigator/'><strong>13-Region DAMA Navigator (Age 50/55 PR Concessions)</strong></a> or <a href='https://changa9090.github.io/parkco-sid-ens-navigator/'><strong>SID 482 → ENS 186 Age Exemptions (High Income / Medical / Academic)</strong></a>."
+            : "<strong>❌ 신청 불가 (만 45세 미만 법정 상한 초과 · DAMA/186 특례 등 대체 경로 검토)</strong>: 다른 항목 합계가 65점 이상이더라도 일반기술이민(189·190·491)은 초청 시점 만 45세 미만 요건(<code>Sch 1 items 1137(4B), 1138(4), 1241(4), table item 3</code>)을 충족하지 못하면 신청이 원천 불가합니다. 만 45~54세 구간은 <a href='https://changa9090.github.io/parkco-dama-navigator/'><strong>DAMA 13개 지역 네비게이터(만 50·55세 연령 상한 특례)</strong></a> 또는 <a href='https://changa9090.github.io/parkco-sid-ens-navigator/'><strong>SID 482 → ENS 186 고소득·의사·대학 교원 연령 면제 특례</strong></a>를 검토하시기 바랍니다.")
           : (en
             ? `<strong>📊 Statutory Breakdown</strong>: Age(${agePts}) + English(${engPts}) + Employment(${cappedExp}) + Education(${eduPts}) + Partner/Single(${partPts}) + Bonus(${auStudy + regStudy + stem + py + ccl}) = <strong>Base ${base189} pts</strong> (190: <strong>${score190} pts</strong> / 491: <strong>${score491} pts</strong>).`
             : `<strong>📊 항목별 합산 내역</strong>: 나이(${agePts}) + 영어(${engPts}) + 경력(${cappedExp}) + 학력(${eduPts}) + 파트너/미혼(${partPts}) + 추가가점(${auStudy + regStudy + stem + py + ccl}) = <strong>기본 ${base189}점</strong> (190: <strong>${score190}점</strong> / 491: <strong>${score491}점</strong>)입니다.`)}
