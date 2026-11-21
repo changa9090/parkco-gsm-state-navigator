@@ -718,13 +718,13 @@
       minHours491: 15,
       streams: [
         "1. Canberra Resident · 190: 캔버라 6개월 이상 거주 + 직전 30주 중 최소 26주간 주 30시간 이상 유급 근무(최소 주급 $1,175 또는 시급 $31 이상) + Proficient(IELTS 7.0) 이상 영어 필수 (단, 요리사 351311 및 ANZSCO Skill Level 3–5 직군은 Competent 6.0 허용).",
-        "2. Canberra Resident · 491: 캔버라 3개월 이상 거주 + 직전 15주 중 최소 13주간 주 15시간 이상 유급 근무(최소 주급 $610 이상, 기존 주 20시간에서 완화!) + Competent 영어 가능.",
+        "2. Canberra Resident · 491: 캔버라 3개월 이상 거주 + 직전 15주 중 최소 13주간 주 15시간 이상 유급 근무(어워드 또는 시장 임금 이상 · 자영업자는 주 $610 이상 소득 기준, 기존 주 20시간에서 완화) + Competent 영어 가능.",
         "3. ACT Doctorate Streamlined Nomination: ACT 소재 대학 박사(PhD) 수료자는 ACT Critical Skills List, 취업·소득 요건, 영어 상향 요건 및 신청비($0)가 모두 면제!",
         "4. Small Business Owner (SBO) & 457/482 Holder Stream: ACT 사업체 지분 51%+ 보유·연매출 $200k·호주인 고용(190 6개월 / 491 3개월) 또는 ACT 스폰서 아래 482 비자로 6개월 이상 근무 시 Critical Skills List 면제."
       ],
       streams_en: [
         "1. Canberra Resident · 190: ≥6m ACT residence + paid work ≥30h/wk in at least 26 of the last 30 weeks (min $1,175/wk or $31/hr) + Proficient English (IELTS 7.0+), unless Chef 351311 or ANZSCO Skill 3–5.",
-        "2. Canberra Resident · 491: ≥3m ACT residence + paid work ≥15h/wk in at least 13 of the last 15 weeks (min $610/wk, reduced from 20h/wk!) + Competent English.",
+        "2. Canberra Resident · 491: ≥3m ACT residence + paid work ≥15h/wk in at least 13 of the last 15 weeks (award or market rate; the $610/wk test applies to self-employed applicants; reduced from 20h/wk) + Competent English.",
         "3. ACT Doctorate Streamlined Nomination: ANU/ACT PhD graduates are exempt from the ACT Critical Skills List, employment/income thresholds, higher English, and pay $0 fee!",
         "4. Small Business Owner (SBO) & 457/482 Holder Stream: 51%+ business ownership ($200k turnover) or 6m working in ACT on a 482 visa with an ACT sponsor waives the Critical Skills List requirement."
       ],
