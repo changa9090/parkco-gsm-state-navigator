@@ -912,8 +912,8 @@
       if (!auStudyChecked) {
         guardHintEl.hidden = false;
         guardHintEl.innerHTML = en
-          ? "🔒 <strong>Schedule 6D Prerequisite Guard (Items 6D81 · 6D101 · 6D7A1)</strong>: Regional Study (+5 pts · Item 6D101) and Specialist STEM Research (+10 pts · Item 6D7A1) require meeting the <strong>Australian Study Requirement (+5 pts · Item 6D81 / reg 1.15F)</strong> first and are auto-zeroed until checked. (Professional Year +5 pts · Item 6D61 / reg 2.26AC(6) may be claimed independently, e.g. by Subclass 476 holders.)"
-          : "🔒 <strong>Schedule 6D 선행요건 자동 잠금 (Items 6D81 · 6D101 · 6D7A1)</strong>: 지방 캠퍼스 학업(+5점 · Item 6D101) 및 STEM 연구석박사(+10점 · Item 6D7A1)는 먼저 <strong>호주 학업 요건 충족(+5점 · Item 6D81 / reg 1.15F)</strong>을 체크해야 활성화됩니다(Professional Year +5점 · Item 6D61 / reg 2.26AC(6)은 476 비자 등 호주 2년 학업 없이도 수료 인정 가능).";
+          ? "🔒 <strong>Schedule 6D Prerequisite Guard (Items 6D81 · 6D101)</strong>: Regional Study (+5 pts · Item 6D101) requires meeting the <strong>Australian Study Requirement (+5 pts · Item 6D81 / reg 1.15F)</strong> first and is auto-zeroed until checked. Specialist education (+10 pts · Item 6D7A1, reg 2.26AC(5A)) has no such prerequisite. (Professional Year +5 pts · Item 6D61 / reg 2.26AC(6) may be claimed independently, e.g. by Subclass 476 holders.)"
+          : "🔒 <strong>Schedule 6D 선행요건 자동 잠금 (Items 6D81 · 6D101)</strong>: 지방 캠퍼스 학업(+5점 · Item 6D101)은 먼저 <strong>호주 학업 요건 충족(+5점 · Item 6D81 / reg 1.15F)</strong>을 체크해야 활성화됩니다. STEM 연구석박사(+10점 · Item 6D7A1, reg 2.26AC(5A))에는 이 선행요건이 없습니다(Professional Year +5점 · Item 6D61 / reg 2.26AC(6)은 476 비자 등 호주 2년 학업 없이도 수료 인정 가능).";
       } else {
         guardHintEl.hidden = true;
         guardHintEl.innerHTML = "";
