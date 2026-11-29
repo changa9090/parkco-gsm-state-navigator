@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T07:45:28+10:00",
+  "generated_at": "2026-11-30T07:45:51+10:00",
   "sources": [
     {
       "id": "migration_regs_sch6d",
@@ -14,15 +14,15 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "2fbcc5ba6182a19b",
-      "content_length": 3581175,
-      "live_method": "frl-legis-store-c291-F2026C01194",
-      "compilation": "291",
-      "register_id": "F2026C01194",
-      "effective_start": "2026-11-03",
-      "clause_count": 2600
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "f0415ca343d81374",
+      "content_length": 3582494,
+      "live_method": "frl-legis-store-c293-F2026C01242",
+      "compilation": "293",
+      "register_id": "F2026C01242",
+      "effective_start": "2026-11-13",
+      "clause_count": 2602
     },
     {
       "id": "dha_189_190_491_vac",
@@ -37,10 +37,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "0ab169e8525c9030",
-      "content_length": 247792,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "9747d61f560c16c1",
+      "content_length": 248848,
       "live_method": "dha-json-api-post"
     },
     {
@@ -56,10 +56,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "89c65d3c3519b88b",
-      "content_length": 1301980,
+      "content_length": 1309402,
       "live_method": "https-direct-live"
     },
     {
@@ -75,10 +75,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "24f8bfcc56be3aaa",
-      "content_length": 1357858,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "d30b9c2e7aaaddb5",
+      "content_length": 1365287,
       "live_method": "https-direct-live"
     },
     {
@@ -94,11 +94,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "558a01653e825bb3",
-      "content_length": 144434,
-      "live_method": "https-direct-live"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "af712f7565c12b2e",
+      "content_length": 10837,
+      "live_method": "insane-search-waf-bypass"
     },
     {
       "id": "nsw_migration",
@@ -113,8 +113,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "c68470c88d2f22c3",
       "content_length": 160349,
       "live_method": "https-direct-live"
@@ -132,11 +132,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "0767e054fbb38f66",
-      "content_length": 107961,
-      "live_method": "https-direct-live"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "c41e6e4aada704ea",
+      "content_length": 22772,
+      "live_method": "insane-search-waf-bypass"
     },
     {
       "id": "wa_migration",
@@ -151,10 +151,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "b64a5a5b93a5e1b0",
-      "content_length": 344334,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "d338866629084c05",
+      "content_length": 347343,
       "live_method": "https-direct-live"
     },
     {
@@ -170,8 +170,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "97f213445293cdc6",
       "content_length": 218811,
       "live_method": "https-direct-live"
@@ -189,11 +189,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "a755d29a909e5aab",
-      "content_length": 8489,
-      "live_method": "insane-search-waf-bypass"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "9b99e19295d157ef",
+      "content_length": 25392,
+      "live_method": "https-direct-live"
     },
     {
       "id": "act_migration",
@@ -208,8 +208,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "a5c5e2a8b1b273a9",
       "content_length": 40347,
       "live_method": "https-direct-live"
@@ -227,10 +227,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "164edc893c582661",
-      "content_length": 35840,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "c998d2fd40064ea2",
+      "content_length": 36306,
       "live_method": "insane-search-waf-bypass"
     }
   ]

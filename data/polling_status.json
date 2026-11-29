@@ -2,18 +2,18 @@
   "navigator": "parkco-gsm-state-navigator",
   "title_ko": "호주 일반기술이민 (189·190·491 Schedule 6D) 점수 계산기 & 8개 주정부 노미네이션 통합 네비게이터",
   "title_en": "Australia GSM Points (189·190·491 Schedule 6D) & 8-State/Territory Nomination Navigator",
-  "last_polled_iso": "2026-11-23T07:45:28+10:00",
-  "as_at_date": "2026-11-23",
+  "last_polled_iso": "2026-11-30T07:45:51+10:00",
+  "as_at_date": "2026-11-30",
   "total_sources": 12,
   "verified_ok_count": 12,
   "live_verified_count": 12,
   "cached_last_good_count": 0,
   "program_status_summary": {
-    "as_at_date": "2026-11-23",
+    "as_at_date": "2026-11-30",
     "total_subclass_records": 16,
-    "current_count": 14,
-    "live_verified_count": 16,
-    "cached_last_good_count": 0,
+    "current_count": 10,
+    "live_verified_count": 12,
+    "cached_last_good_count": 4,
     "absent_count": 2,
     "badge_counts": {
       "open": 3,
@@ -79,15 +79,15 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "2fbcc5ba6182a19b",
-      "content_length": 3581175,
-      "live_method": "frl-legis-store-c291-F2026C01194",
-      "compilation": "291",
-      "register_id": "F2026C01194",
-      "effective_start": "2026-11-03",
-      "clause_count": 2600
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "f0415ca343d81374",
+      "content_length": 3582494,
+      "live_method": "frl-legis-store-c293-F2026C01242",
+      "compilation": "293",
+      "register_id": "F2026C01242",
+      "effective_start": "2026-11-13",
+      "clause_count": 2602
     },
     {
       "id": "dha_189_190_491_vac",
@@ -102,10 +102,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "0ab169e8525c9030",
-      "content_length": 247792,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "9747d61f560c16c1",
+      "content_length": 248848,
       "live_method": "dha-json-api-post"
     },
     {
@@ -121,10 +121,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "89c65d3c3519b88b",
-      "content_length": 1301980,
+      "content_length": 1309402,
       "live_method": "https-direct-live"
     },
     {
@@ -140,10 +140,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "24f8bfcc56be3aaa",
-      "content_length": 1357858,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "d30b9c2e7aaaddb5",
+      "content_length": 1365287,
       "live_method": "https-direct-live"
     },
     {
@@ -159,11 +159,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "558a01653e825bb3",
-      "content_length": 144434,
-      "live_method": "https-direct-live"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "af712f7565c12b2e",
+      "content_length": 10837,
+      "live_method": "insane-search-waf-bypass"
     },
     {
       "id": "nsw_migration",
@@ -178,8 +178,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "c68470c88d2f22c3",
       "content_length": 160349,
       "live_method": "https-direct-live"
@@ -197,11 +197,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "0767e054fbb38f66",
-      "content_length": 107961,
-      "live_method": "https-direct-live"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "c41e6e4aada704ea",
+      "content_length": 22772,
+      "live_method": "insane-search-waf-bypass"
     },
     {
       "id": "wa_migration",
@@ -216,10 +216,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "b64a5a5b93a5e1b0",
-      "content_length": 344334,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "d338866629084c05",
+      "content_length": 347343,
       "live_method": "https-direct-live"
     },
     {
@@ -235,8 +235,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "97f213445293cdc6",
       "content_length": 218811,
       "live_method": "https-direct-live"
@@ -254,11 +254,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "a755d29a909e5aab",
-      "content_length": 8489,
-      "live_method": "insane-search-waf-bypass"
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "9b99e19295d157ef",
+      "content_length": 25392,
+      "live_method": "https-direct-live"
     },
     {
       "id": "act_migration",
@@ -273,8 +273,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
       "sha256_prefix": "a5c5e2a8b1b273a9",
       "content_length": 40347,
       "live_method": "https-direct-live"
@@ -292,10 +292,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-11-23T07:45:28+10:00",
-      "last_verified_ok": "2026-11-23T07:45:28+10:00",
-      "sha256_prefix": "164edc893c582661",
-      "content_length": 35840,
+      "last_checked": "2026-11-30T07:45:51+10:00",
+      "last_verified_ok": "2026-11-30T07:45:51+10:00",
+      "sha256_prefix": "c998d2fd40064ea2",
+      "content_length": 36306,
       "live_method": "insane-search-waf-bypass"
     }
   ]
