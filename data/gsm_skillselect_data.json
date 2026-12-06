@@ -1,9 +1,9 @@
 {
   "status": "verified_ok",
   "http_status": 200,
-  "bytes": 1365287,
-  "sha256": "d30b9c2e7aaaddb5311a213b01b5bcba4d54ea499f90e744e0350fe3dbfb799b",
-  "sha256_prefix": "d30b9c2e7aaaddb5",
+  "bytes": 1363819,
+  "sha256": "fd5d7355f7e6364718a68b0e08cffc247f60ca77072b6c5bf81a0060d51bec9f",
+  "sha256_prefix": "fd5d7355f7e63647",
   "latest_round_date": "4 June 2026",
   "round_summary": [],
   "occupation_count": 0,
