@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:45:06+10:00",
+  "generated_at": "2026-12-28T07:45:33+10:00",
   "sources": [
     {
       "id": "migration_regs_sch6d",
@@ -14,15 +14,15 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
-      "sha256_prefix": "36c17c7c7d5be59c",
-      "content_length": 3596306,
-      "live_method": "frl-legis-store-c295-F2026C01333",
-      "compilation": "295",
-      "register_id": "F2026C01333",
-      "effective_start": "2026-12-05",
-      "clause_count": 2609
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
+      "sha256_prefix": "6a27892bc7f04651",
+      "content_length": 3598239,
+      "live_method": "frl-legis-store-c296-F2026C01377",
+      "compilation": "296",
+      "register_id": "F2026C01377",
+      "effective_start": "2026-12-16",
+      "clause_count": 2611
     },
     {
       "id": "dha_189_190_491_vac",
@@ -37,8 +37,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "d077de20adab5dfa",
       "content_length": 248881,
       "live_method": "dha-json-api-post"
@@ -56,10 +56,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "89c65d3c3519b88b",
-      "content_length": 1319600,
+      "content_length": 1320054,
       "live_method": "https-direct-live"
     },
     {
@@ -75,10 +75,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
-      "sha256_prefix": "effecebc0c4c8f43",
-      "content_length": 1375480,
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
+      "sha256_prefix": "5cf3769ad36ae95a",
+      "content_length": 1375934,
       "live_method": "https-direct-live"
     },
     {
@@ -94,8 +94,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "10a94ce5e01dd661",
       "content_length": 10984,
       "live_method": "insane-search-waf-bypass"
@@ -113,10 +113,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "338492e702eece1f",
-      "content_length": 160717,
+      "content_length": 161522,
       "live_method": "https-direct-live"
     },
     {
@@ -132,10 +132,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
-      "sha256_prefix": "4986517a58fbb309",
-      "content_length": 107196,
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
+      "sha256_prefix": "5049dcdda74856ae",
+      "content_length": 107192,
       "live_method": "https-direct-live"
     },
     {
@@ -151,10 +151,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
-      "sha256_prefix": "736bb918b2e8bf21",
-      "content_length": 353133,
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
+      "sha256_prefix": "54a16c1ef5618c1d",
+      "content_length": 355232,
       "live_method": "https-direct-live"
     },
     {
@@ -170,8 +170,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "97f213445293cdc6",
       "content_length": 218811,
       "live_method": "https-direct-live"
@@ -189,11 +189,11 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
-      "sha256_prefix": "9b99e19295d157ef",
-      "content_length": 25392,
-      "live_method": "https-direct-live"
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
+      "sha256_prefix": "a755d29a909e5aab",
+      "content_length": 8489,
+      "live_method": "insane-search-waf-bypass"
     },
     {
       "id": "act_migration",
@@ -208,8 +208,8 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "a5c5e2a8b1b273a9",
       "content_length": 40347,
       "live_method": "https-direct-live"
@@ -227,10 +227,10 @@
       "status": "verified_ok",
       "freshness": "live_verified",
       "http_status": 200,
-      "last_checked": "2026-12-21T07:45:06+10:00",
-      "last_verified_ok": "2026-12-21T07:45:06+10:00",
+      "last_checked": "2026-12-28T07:45:33+10:00",
+      "last_verified_ok": "2026-12-28T07:45:33+10:00",
       "sha256_prefix": "8d4f142c9bf3250c",
-      "content_length": 158554,
+      "content_length": 158542,
       "live_method": "https-direct-live"
     }
   ]
